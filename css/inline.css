@@ -1,0 +1,38 @@
+/* ===== Розмітка за допомогою INLINE-БЛОКІВ (display: inline-block) ===== */
+
+.page {
+    width: 960px;
+    margin: 20px auto;
+    border: 2px solid #000;
+    box-shadow: 6px 6px 0 #999;
+    background: #fff;
+}
+
+/* Колонки стоять в один рядок як «слова». Пробіли між тегами в HTML
+   дали б зайвий проміжок, тому в батька font-size: 0,
+   а в дочірніх блоках розмір шрифту повертаємо. */
+.middle {
+    font-size: 0;
+    background: linear-gradient(to right, #3366ff 200px, #fff 200px);  /* синя колонка 2 на всю висоту */
+}
+
+.b2, .main, .b3, .b4 {
+    display: inline-block;
+    vertical-align: top;             /* вирівнюємо блоки по верхньому краю */
+    font-size: 16px;
+}
+
+.b2   { width: 200px; }
+.main { width: 756px; padding: 15px; }   /* 960 - 2*2 (рамка) - 200 */
+
+.nav { margin-bottom: 15px; }
+
+.row {
+    font-size: 0;
+    background: linear-gradient(to left, #3366ff 200px, #fff 200px);   /* синя колонка 4 на всю висоту */
+}
+
+.b3 { width: 511px; margin-right: 15px; }
+.b4 { width: 200px; background: transparent; }
+
+.b5 { display: block; }

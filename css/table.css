@@ -1,0 +1,36 @@
+/* ===== Розмітка за допомогою ТАБЛИЦІ ===== */
+
+/* Зовнішня таблиця: рядок 1 — шапка, рядок 2 — колонка 2 + права частина, рядок 3 — підвал */
+.layout {
+    width: 960px;
+    margin: 20px auto;
+    border-collapse: collapse;       /* прибираємо проміжки між комірками */
+    border: 2px solid #000;
+    box-shadow: 6px 6px 0 #999;
+    background: #fff;
+}
+.layout td {
+    padding: 0;
+    vertical-align: top;             /* вміст комірок притискаємо до верху */
+}
+.layout td.b1, .layout td.b5 { padding: 10px 20px; }
+.layout td.b2 {
+    width: 200px;
+    padding: 15px;
+}
+.layout td.main { padding: 15px; }
+
+/* Вкладена таблиця всередині правої частини: червона смуга, потім блоки 3 і 4 */
+.inner {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 15px;          /* відступ між смугою меню і блоками */
+    margin-top: -15px;
+}
+.inner td { vertical-align: top; padding: 0; }
+.inner td.b3 { padding: 15px 20px; }
+.inner td.gap { width: 15px; }       /* порожня комірка-проміжок між 3 і 4 */
+.inner td.b4 {
+    width: 200px;
+    padding: 15px;
+}

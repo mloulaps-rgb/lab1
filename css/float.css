@@ -1,0 +1,53 @@
+/* ===== Розмітка за допомогою ПЛАВАЮЧИХ БЛОКІВ (float) ===== */
+
+.page {
+    width: 960px;
+    margin: 20px auto;
+    border: 2px solid #000;
+    box-shadow: 6px 6px 0 #999;
+    background: #fff;
+}
+
+/* Середня частина. Плаваючі колонки мають різну висоту, тому синій фон
+   колонки 2 малюємо фоном батьківського блоку («faux columns»):
+   перші 200px — сині, решта — біла. */
+.middle {
+    background: linear-gradient(to right, #3366ff 200px, #fff 200px);
+}
+
+.b2 {
+    float: left;                     /* блок 2 обтікається зліва */
+    width: 200px;
+}
+
+.main {
+    margin-left: 200px;              /* місце під блок 2 */
+    padding: 15px;
+}
+
+.nav { margin-bottom: 15px; }
+
+/* Ряд із блоками 3 і 4: той самий прийом для синього блоку 4 справа */
+.row {
+    background: linear-gradient(to left, #3366ff 200px, #fff 200px);
+}
+
+.b3 {
+    float: left;
+    width: 511px;                    /* 956 (без рамки) - 200 (блок 2) - 2*15 (padding) - 200 (блок 4) - 15 (проміжок) */
+}
+
+.b4 {
+    float: right;
+    width: 200px;
+    background: transparent;         /* колір дає фон .row */
+}
+
+/* clearfix: батьківський блок охоплює плаваючі елементи */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.b5 { clear: both; }                 /* підвал завжди під усіма колонками */

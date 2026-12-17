@@ -1,0 +1,85 @@
+/* ===== Спільні стилі для всіх сторінок (кольори, шрифти, меню) ===== */
+
+* {
+    box-sizing: border-box;          /* ширина включає padding і border */
+}
+
+body {
+    margin: 0;
+    background: #e9e9e9;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* Кольори блоків зі схеми варіанта 03 */
+.yellow { background: #ffc800; }
+.blue   { background: #3366ff; color: #fff; }
+.red    { background: #ff5555; }
+
+/* Блок 1 — шапка */
+.b1 {
+    padding: 10px 20px;
+    border-bottom: 2px solid #000;
+}
+.b1 .search {
+    width: 240px;
+    padding: 4px 8px;
+    border: 2px solid #000;
+    background: #fff;
+    font: inherit;
+}
+.b1 .site-title {
+    float: right;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Блок 2 і 4 — сині колонки */
+.b2, .b4 {
+    padding: 15px;
+    color: #fff;
+}
+.b2 a, .b4 a { color: #fff; }
+.b2 h3, .b4 h3 { margin-top: 0; }
+
+/* Червона смуга — навігаційне меню */
+.nav {
+    padding: 8px 10px;
+    border: 1px solid #000;
+}
+.nav a {
+    display: inline-block;
+    margin-right: 6px;
+    padding: 3px 10px;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav a:hover   { background: #fff; }
+.nav a.active  { background: #fff; border: 1px solid #000; }
+
+/* Блок 3 — основний текст */
+.b3 {
+    padding: 15px 20px;
+    border: 1px solid #999;
+    background: #fff;
+}
+.b3 h1 { margin-top: 0; }
+.b3 p  { text-align: justify; }
+.author { font-style: italic; }
+
+/* Червона плашка внизу блоку 3 */
+.plaque {
+    margin-top: 20px;
+    padding: 6px 10px;
+    text-align: center;
+    border: 1px solid #000;
+}
+.plaque a { color: #000; font-weight: bold; }
+
+/* Блок 5 — підвал */
+.b5 {
+    padding: 10px 20px;
+    border-top: 2px solid #000;
+}
