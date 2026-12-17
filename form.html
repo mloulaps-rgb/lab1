@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/float.css">
+</head>
+<body>
+<!-- Сторінка з формою (макет на float-блоках) -->
+<div class="page">
+    <!-- Блок 1: шапка -->
+    <header class="b1 yellow">
+        <input class="search" type="search" placeholder="Пошук...">
+        <span class="site-title">Лабораторна робота №1</span>
+    </header>
+
+    <div class="middle clearfix">
+        <!-- Блок 2: ліва синя колонка -->
+        <aside class="b2">
+            <h3>Розділи сайту</h3>
+            <p>Скористайтеся меню вгорі, щоб перейти до інших сторінок.</p>
+        </aside>
+
+        <!-- Права частина -->
+        <div class="main">
+        <nav class="nav red">
+            <a href="index.html">Таблиця</a>
+            <a href="float.html">Float-блоки</a>
+            <a href="inline.html">Inline-блоки</a>
+            <a href="image.html">Малюнок</a>
+            <a href="form.html" class="active">Форма</a>
+        </nav>
+
+            <div class="row clearfix">
+                <!-- Блок 3: основний вміст -->
+                <main class="b3">
+                <h1 id="top">Анкета</h1>
+                <form action="#" method="get">
+                    <p>
+                        <label for="user_name">Прізвище, ім'я, по батькові *</label><br>
+                        <input type="text" id="user_name" name="user_name" size="40" required>
+                    </p>
+                    <p>
+                        <label for="user_email">E-mail</label><br>
+                        <input type="email" id="user_email" name="user_email" size="40">
+                    </p>
+                    <p>
+                        <label for="user_birthdate">Дата народження *</label><br>
+                        <input type="date" id="user_birthdate" name="user_birthdate" required>
+                    </p>
+                    <p>
+                        Стать *<br>
+                        <label><input type="radio" name="user_sex" value="Чоловіча" required> Чоловіча</label>
+                        <label><input type="radio" name="user_sex" value="Жіноча"> Жіноча</label>
+                    </p>
+                    <p>* — обов'язкові поля</p>
+                    <p><button type="submit">Надіслати</button></p>
+                </form>
+                    <div class="plaque red"><a href="#top">&uarr; На початок</a></div>
+                </main>
+
+                <!-- Блок 4: права синя колонка -->
+                <aside class="b4">
+            <h3>Про автора</h3>
+            <p>Фрідріх Ніцше (1844–1900) — німецький філософ і філолог.
+            «Так казав Заратустра» написана в 1883–1885 роках.</p>
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <!-- Блок 5: підвал -->
+    <footer class="b5 yellow">&copy; 2026, Прізвище Ім'я, група ___. Веб-програмування</footer>
+</div>
+</body>
+</html>

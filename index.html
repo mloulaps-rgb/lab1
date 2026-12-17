@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Варіант 03 — таблиця</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/table.css">
+</head>
+<body>
+<!-- Розмітка за допомогою ТАБЛИЦІ -->
+<table class="layout">
+    <tr>
+        <!-- Блок 1: шапка на всю ширину (colspan="2") -->
+        <td class="b1 yellow" colspan="2">
+        <input class="search" type="search" placeholder="Пошук...">
+        <span class="site-title">Лабораторна робота №1</span>
+        </td>
+    </tr>
+    <tr>
+        <!-- Блок 2: ліва синя колонка -->
+        <td class="b2 blue">
+            <h3>Зміст</h3>
+            <ul>
+                <li><a href="#s1">Розділ 1</a></li>
+                <li><a href="#s2">Розділ 2</a></li>
+                <li><a href="#s3">Розділ 3</a></li>
+                <li><a href="#s4">Розділ 4</a></li>
+                <li><a href="#s5">Розділ 5</a></li>
+            </ul>
+        </td>
+        <!-- Права частина: вкладена таблиця -->
+        <td class="main">
+            <table class="inner">
+                <tr>
+                    <!-- Червона смуга з меню -->
+                    <td colspan="3">
+        <nav class="nav red">
+            <a href="index.html" class="active">Таблиця</a>
+            <a href="float.html">Float-блоки</a>
+            <a href="inline.html">Inline-блоки</a>
+            <a href="image.html">Малюнок</a>
+            <a href="form.html">Форма</a>
+        </nav>
+                    </td>
+                </tr>
+                <tr>
+                    <!-- Блок 3: основний вміст -->
+                    <td class="b3">
+                <h1 id="top">Так казав Заратустра</h1>
+                <p class="author">Фрідріх Ніцше</p>
+                <h2>Частина перша</h2>
+                <h3>Переднє слово Заратустри</h3>
+                <h4 id="s1">1</h4>
+                <p>[Вставте сюди перший абзац розділу 1 з ukrlib.com.ua]</p>
+                <p>[Кожен наступний абзац — в окремий тег &lt;p&gt;]</p>
+                <h4 id="s2">2</h4>
+                <p>[Вставте сюди перший абзац розділу 2 з ukrlib.com.ua]</p>
+                <p>[Кожен наступний абзац — в окремий тег &lt;p&gt;]</p>
+                <h4 id="s3">3</h4>
+                <p>[Вставте сюди перший абзац розділу 3 з ukrlib.com.ua]</p>
+                <p>[Кожен наступний абзац — в окремий тег &lt;p&gt;]</p>
+                <h4 id="s4">4</h4>
+                <p>[Вставте сюди перший абзац розділу 4 з ukrlib.com.ua]</p>
+                <p>[Кожен наступний абзац — в окремий тег &lt;p&gt;]</p>
+                <h4 id="s5">5</h4>
+                <p>[Вставте сюди перший абзац розділу 5 з ukrlib.com.ua]</p>
+                <p>[Кожен наступний абзац — в окремий тег &lt;p&gt;]</p>
+                        <div class="plaque red"><a href="#top">&uarr; На початок</a></div>
+                    </td>
+                    <td class="gap"></td>
+                    <!-- Блок 4: права синя колонка -->
+                    <td class="b4 blue">
+            <h3>Про автора</h3>
+            <p>Фрідріх Ніцше (1844–1900) — німецький філософ і філолог.
+            «Так казав Заратустра» написана в 1883–1885 роках.</p>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <!-- Блок 5: підвал -->
+        <td class="b5 yellow" colspan="2">&copy; 2026, Прізвище Ім'я, група ___. Веб-програмування</td>
+    </tr>
+</table>
+</body>
+</html>

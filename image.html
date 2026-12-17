@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Малюнок</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/float.css">
+</head>
+<body>
+<!-- Сторінка з малюнком (макет на float-блоках) -->
+<div class="page">
+    <!-- Блок 1: шапка -->
+    <header class="b1 yellow">
+        <input class="search" type="search" placeholder="Пошук...">
+        <span class="site-title">Лабораторна робота №1</span>
+    </header>
+
+    <div class="middle clearfix">
+        <!-- Блок 2: ліва синя колонка -->
+        <aside class="b2">
+            <h3>Розділи сайту</h3>
+            <p>Скористайтеся меню вгорі, щоб перейти до інших сторінок.</p>
+        </aside>
+
+        <!-- Права частина -->
+        <div class="main">
+        <nav class="nav red">
+            <a href="index.html">Таблиця</a>
+            <a href="float.html">Float-блоки</a>
+            <a href="inline.html">Inline-блоки</a>
+            <a href="image.html" class="active">Малюнок</a>
+            <a href="form.html">Форма</a>
+        </nav>
+
+            <div class="row clearfix">
+                <!-- Блок 3: основний вміст -->
+                <main class="b3">
+                <h1 id="top">Малюнок</h1>
+                <figure>
+                    <img src="images/candle.svg" alt="Свічка" width="240">
+                    <figcaption>Свічка</figcaption>
+                </figure>
+                    <div class="plaque red"><a href="#top">&uarr; На початок</a></div>
+                </main>
+
+                <!-- Блок 4: права синя колонка -->
+                <aside class="b4">
+            <h3>Про автора</h3>
+            <p>Фрідріх Ніцше (1844–1900) — німецький філософ і філолог.
+            «Так казав Заратустра» написана в 1883–1885 роках.</p>
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <!-- Блок 5: підвал -->
+    <footer class="b5 yellow">&copy; 2026, Прізвище Ім'я, група ___. Веб-програмування</footer>
+</div>
+</body>
+</html>
